@@ -75,6 +75,20 @@ function renderPublic(){
  </main><footer class="site-footer"><a href="#inicio"><img src="assets/brand/logo-compacto.png" alt="Hotel Sol del Caribe"></a><span>Descansa · Disfruta · Vuelve</span><a class="admin-entry" href="?admin=1#recepcion">Acceso de administración ↗</a><small>Portal de demostración local · No recibe reservas reales</small></footer>
  <dialog class="lightbox" id="publicLightbox"><button type="button" class="lightbox-close" data-action="close-lightbox" aria-label="Cerrar imagen">×</button><img id="lightboxImage" alt=""><p id="lightboxCaption"></p></dialog>`;
  $('#publicSearchResults').innerHTML='';
+ loadSatiaPublicChat();
+}
+function loadSatiaPublicChat(){
+ if(appMode!=='public'||document.querySelector('script[data-hotel-satia-chat]'))return;
+ const widget=document.createElement('script');
+ widget.src='https://satia.so/embed.js';
+ widget.dataset.src='https://satia.so/shared/view/709e970057255061adcf588b';
+ widget.dataset.mode='bubble';
+ widget.dataset.title='Habla con Lucho';
+ widget.dataset.color='#3498DB';
+ widget.dataset.position='right';
+ widget.defer=true;
+ widget.dataset.hotelSatiaChat='true';
+ document.head.append(widget);
 }
 function runPublicSearch(form){
  const fd=new FormData(form);const start=String(fd.get('start')||''),end=String(fd.get('end')||''),guests=Number(fd.get('guests')||1);
