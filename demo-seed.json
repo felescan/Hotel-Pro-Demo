@@ -1,0 +1,82 @@
+{
+  "source": "Conjunto de datos sintéticos preparado para la demostración local.",
+  "notice": "Todos los nombres, contactos, ubicaciones, fechas y notas son ficticios. No se conecta a MariaDB ni a servicios de reservas.",
+  "hotel": {
+    "name": "Hotel Sol del Caribe",
+    "website": "https://hotel-sol-del-caribe.example",
+    "email": "reservas@hotel-sol-del-caribe.invalid",
+    "phone": "+00 000 000 0000",
+    "city": "Ciudad Demo Caribe",
+    "address": "Avenida de Muestra 100, Zona Ficticia",
+    "currency": "EUR",
+    "checkInTime": "15:00",
+    "checkOutTime": "11:00"
+  },
+  "rooms": [
+    {"id":"room-1","number":"101","name":"Habitación Standard 101","category":"Habitación Standard","capacity":2,"rate":120,"active":true,"description":"Habitación confortable con cama matrimonial, aire acondicionado y TV","image":"assets/rooms/1.png","color":"#648b72"},
+    {"id":"room-2","number":"102","name":"Habitación Standard 102","category":"Habitación Standard","capacity":2,"rate":120,"active":true,"description":"Habitación acogedora con vista al jardín","image":"assets/rooms/2.png","color":"#648b72"},
+    {"id":"room-3","number":"201","name":"Suite Master 201","category":"Suite Master","capacity":4,"rate":250,"active":true,"description":"Suite lujosa con hidromasaje y balcón","image":"assets/rooms/3.png","color":"#9a805b"},
+    {"id":"room-4","number":"202","name":"Suite Master 202","category":"Suite Master","capacity":4,"rate":250,"active":true,"description":"Suite con sala de estar y vista panorámica","image":"assets/rooms/4.png","color":"#9a805b"},
+    {"id":"room-5","number":"301","name":"Chalé Familiar 301","category":"Chalé Familiar","capacity":6,"rate":180,"active":true,"description":"Chalé espacioso ideal para familias","image":"assets/rooms/5.png","color":"#b28b55"},
+    {"id":"room-6","number":"302","name":"Chalé Familiar 302","category":"Chalé Familiar","capacity":6,"rate":180,"active":true,"description":"Chalé con cocina equipada y área de ocio","image":"assets/rooms/6.png","color":"#b28b55"},
+    {"id":"room-7","number":"103","name":"Habitación Standard 103","category":"Habitación Standard","capacity":2,"rate":120,"active":false,"description":"Habitación con decoración moderna","image":"assets/rooms/7.png","color":"#648b72"},
+    {"id":"room-8","number":"001","name":"Habitación Económica 001","category":"Habitación Económica","capacity":1,"rate":80,"active":true,"description":"Habitación individual básica y confortable","image":"assets/rooms/8.png","color":"#81857f"}
+  ],
+  "guests": [
+    {"id":"guest-1","name":"Huésped Demo 01","email":"huesped01@example.invalid","phone":"000 000 0000","city":"Ciudad Demo 01","active":true},
+    {"id":"guest-2","name":"Huésped Demo 02","email":"huesped02@example.invalid","phone":"000 000 0000","city":"Ciudad Demo 02","active":true},
+    {"id":"guest-3","name":"Huésped Demo 03","email":"huesped03@example.invalid","phone":"000 000 0000","city":"Ciudad Demo 03","active":true},
+    {"id":"guest-4","name":"Huésped Demo 04","email":"huesped04@example.invalid","phone":"000 000 0000","city":"Ciudad Demo 04","active":true},
+    {"id":"guest-5","name":"Huésped Demo 05","email":"huesped05@example.invalid","phone":"000 000 0000","city":"Ciudad Demo 05","active":true},
+    {"id":"guest-6","name":"Huésped Demo 06","email":"huesped06@example.invalid","phone":"000 000 0000","city":"Ciudad Demo 06","active":true},
+    {"id":"guest-7","name":"Huésped Demo 07","email":"huesped07@example.invalid","phone":"000 000 0000","city":"Ciudad Demo 07","active":true},
+    {"id":"guest-8","name":"Huésped Demo 08","email":"huesped08@example.invalid","phone":"000 000 0000","city":"Ciudad Demo 08","active":true}
+  ],
+  "services": [
+    {"id":"service-1","name":"Agua mineral 500 ml","category":"Minibar","price":3.5,"active":true},
+    {"id":"service-2","name":"Refresco 350 ml","category":"Minibar","price":5,"active":true},
+    {"id":"service-3","name":"Cerveza 350 ml","category":"Minibar","price":8.5,"active":true},
+    {"id":"service-4","name":"Jugo de naranja 300 ml","category":"Minibar","price":4.75,"active":true},
+    {"id":"service-5","name":"Chocolate","category":"Minibar","price":6.25,"active":true},
+    {"id":"service-6","name":"Galleta de chocolate","category":"Minibar","price":4.5,"active":true},
+    {"id":"service-7","name":"Maní tostado","category":"Minibar","price":3.75,"active":true},
+    {"id":"service-8","name":"Champú","category":"Higiene","price":12.9,"active":true},
+    {"id":"service-9","name":"Jabón","category":"Higiene","price":4.25,"active":true},
+    {"id":"service-10","name":"Pasta dental","category":"Higiene","price":8.75,"active":true},
+    {"id":"service-11","name":"Detergente","category":"Limpieza","price":3.9,"active":true},
+    {"id":"service-12","name":"Papel higiénico","category":"Limpieza","price":2.5,"active":true},
+    {"id":"service-13","name":"Toalla de baño","category":"Ropa de cama","price":25,"active":true},
+    {"id":"service-14","name":"Sábana matrimonial","category":"Ropa de cama","price":45,"active":true},
+    {"id":"service-15","name":"Control remoto de TV","category":"Electrónicos","price":35,"active":true}
+  ],
+  "reservations": [
+    {"id":"R-DEMO-001","roomId":"room-1","guestId":"guest-1","guests":2,"start":"2026-11-27","end":"2026-11-29","status":"estado_no_registrado","note":"Nota ficticia de una estadía de prueba ya finalizada.","checkInAt":"2026-11-27T15:00:00","checkOutAt":"2026-11-29T11:00:00"},
+    {"id":"R-DEMO-002","roomId":"room-1","guestId":"guest-1","guests":2,"start":"2026-12-02","end":"2026-12-05","status":"check_in","note":"Registro de llegada sintético para la demostración.","checkInAt":"2026-12-02T15:00:00","checkOutAt":null},
+    {"id":"R-DEMO-003","roomId":"room-3","guestId":"guest-2","guests":2,"start":"2026-12-03","end":"2026-12-07","status":"confirmada","note":"Nota ficticia: solicitud de amenidad de prueba.","checkInAt":null,"checkOutAt":null},
+    {"id":"R-DEMO-004","roomId":"room-5","guestId":"guest-4","guests":4,"start":"2026-12-04","end":"2026-12-08","status":"solicitud_pendiente","note":"Estadía familiar de muestra para probar solicitudes.","checkInAt":null,"checkOutAt":null},
+    {"id":"R-DEMO-005","roomId":"room-2","guestId":"guest-3","guests":2,"start":"2026-12-06","end":"2026-12-09","status":"confirmada","note":"Nota de prueba: horario flexible de llegada.","checkInAt":null,"checkOutAt":null},
+    {"id":"R-DEMO-006","roomId":"room-8","guestId":"guest-5","guests":1,"start":"2026-12-01","end":"2026-12-02","status":"check_out","note":"Estadía sintética completada para la demostración.","checkInAt":"2026-12-01T15:00:00","checkOutAt":"2026-12-02T11:00:00"},
+    {"id":"R-DEMO-007","roomId":"room-4","guestId":"guest-6","guests":3,"start":"2026-12-02","end":"2026-12-04","status":"confirmada","note":"","checkInAt":null,"checkOutAt":null}
+  ],
+  "requests": [
+    {"id":"SOL-DEMO-001","guestId":"guest-7","roomCategory":"Chalé Familiar","guests":3,"start":"2026-12-09","end":"2026-12-12","status":"nueva","channel":"Formulario web","createdAt":"2026-12-02T09:10:00","note":"Preferencia ficticia: habitación en planta baja."},
+    {"id":"SOL-DEMO-002","guestId":"guest-8","roomCategory":"Suite Master","guests":2,"start":"2026-12-08","end":"2026-12-10","status":"en_revision","channel":"WhatsApp","createdAt":"2026-12-02T08:25:00","note":"Consulta de muestra pendiente de respuesta."}
+  ],
+  "inventory": [
+    {"serviceId":"service-1","stock":150},
+    {"serviceId":"service-2","stock":80},
+    {"serviceId":"service-3","stock":60},
+    {"serviceId":"service-4","stock":45},
+    {"serviceId":"service-5","stock":30},
+    {"serviceId":"service-6","stock":25},
+    {"serviceId":"service-7","stock":40},
+    {"serviceId":"service-8","stock":20},
+    {"serviceId":"service-9","stock":35},
+    {"serviceId":"service-10","stock":15},
+    {"serviceId":"service-11","stock":25},
+    {"serviceId":"service-12","stock":50},
+    {"serviceId":"service-13","stock":40},
+    {"serviceId":"service-14","stock":30},
+    {"serviceId":"service-15","stock":10}
+  ]
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#212f3c">
+  <meta name="description" content="Hotel Sol del Caribe: descanso, hospitalidad y habitaciones para disfrutar.">
+  <title>Hotel Sol del Caribe · Descansa, disfruta, vuelve</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="brand.css">
+</head>
+<body>
+  <div id="publicSite" class="public-site"></div>
+  <div class="app-shell admin-shell" id="adminShell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="?public=1" aria-label="Hotel Sol del Caribe, inicio">
+        <img class="brand-logo" src="assets/brand/logo-compacto.png" alt="Hotel Sol del Caribe">
+      </a>
+      <div class="workspace-label">OPERACIÓN</div>
+      <nav id="navigation" aria-label="Navegación principal"></nav>
+      <div class="sidebar-bottom">
+        <div class="workspace-card"><span class="online-dot"></span><span><b id="workspaceHotelName">Hotel Sol del Caribe</b><small>Administración local</small></span></div>
+        <div class="user-card"><span class="avatar">AR</span><span><b>Administración</b><small>Recepción</small></span><button class="icon-button" title="Perfil" aria-label="Perfil">···</button></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <div class="admin-demo-ribbon"><span>VERSIÓN DE DEMOSTRACIÓN</span></div>
+      <header class="topbar">
+        <button class="mobile-menu icon-button" id="menuButton" aria-label="Abrir menú">☰</button>
+        <div class="breadcrumb"><span>Hotel Sol del Caribe</span><span class="slash">/</span><b id="crumbCurrent">Recepción</b></div>
+        <div class="top-actions"><a class="public-link" href="?public=1">Ver portal público ↗</a><span class="local-badge"><i></i> Datos locales</span><span class="avatar avatar-small">AD</span></div>
+      </header>
+      <div id="app" class="page-content"></div>
+    </main>
+  </div>
+  <dialog id="modal" class="modal"><form method="dialog" class="modal-card" id="modalContent"></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
